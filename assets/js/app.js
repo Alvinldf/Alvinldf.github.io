@@ -251,7 +251,7 @@ function initAnalyticsAndReferral(params, analyticsCfg = {}) {
     document.head.appendChild(script);
   }
 
-  if (analyticsCfg.ga4MeasurementId) {
+  if (analyticsCfg.ga4MeasurementId && typeof window.gtag !== 'function') {
     const gtagScript = document.createElement('script');
     gtagScript.async = true;
     gtagScript.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(analyticsCfg.ga4MeasurementId)}`;

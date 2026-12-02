@@ -8,7 +8,7 @@
   "analytics": {
     "umamiWebsiteId": "",
     "umamiScriptUrl": "https://cloud.umami.is/script.js",
-    "ga4MeasurementId": "",
+    "ga4MeasurementId": "G-DZHB8MQ2YW",
     "stripTrackingNoise": true
   },
   "socials": {
