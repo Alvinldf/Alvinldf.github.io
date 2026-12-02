@@ -1,0 +1,260 @@
+{
+  "name": "Alvin Sulca Vega",
+  "shortName": "Alvin Sulca",
+  "initials": "AS",
+  "handle": "@alvinldf",
+  "email": "alvinldf@gmail.com",
+  "siteUrl": "https://alvinldf.github.io",
+  "analytics": {
+    "umamiWebsiteId": "",
+    "umamiScriptUrl": "https://cloud.umami.is/script.js",
+    "ga4MeasurementId": "",
+    "stripTrackingNoise": true
+  },
+  "socials": {
+    "linkedin": "https://www.linkedin.com/in/alvin-sulca-vega/",
+    "github": "https://github.com/Alvinldf",
+    "youtube": "https://www.youtube.com/@alvinldf",
+    "instagram": "https://www.instagram.com/alvinsulca/",
+    "twitter": "https://x.com/alvinldf",
+    "email": "mailto:alvinldf@gmail.com"
+  },
+  "techStack": [
+    {
+      "id": "languages",
+      "label": { "en": "Languages", "es": "Lenguajes" },
+      "items": ["Python", "SQL", "TypeScript", "JavaScript", "R"]
+    },
+    {
+      "id": "data-ai",
+      "label": { "en": "Data Science, AI & MLOps", "es": "Ciencia de Datos, IA y MLOps" },
+      "items": ["Machine Learning", "GenAI & RAG", "MLflow", "Time-Series Forecasting", "Data Integration", "Econometrics"]
+    },
+    {
+      "id": "cloud-devops",
+      "label": { "en": "Cloud & Infrastructure", "es": "Nube e Infraestructura" },
+      "items": ["AWS App Runner", "Google Cloud Platform", "Docker", "REST APIs", "Git & CI/CD"]
+    },
+    {
+      "id": "monitoring-bi",
+      "label": { "en": "Observability & BI", "es": "Monitoreo y Analítica" },
+      "items": ["InfluxDB", "Grafana", "Power BI", "Real-Time Alerting", "Industrial Telemetry"]
+    }
+  ],
+  "metrics": [
+    {
+      "value": "5+",
+      "label": { "en": "Years in Data, AI & Software", "es": "Años en Datos, IA y Software" }
+    },
+    {
+      "value": "+6%",
+      "label": { "en": "Paid Ad ROI Lift on GCP", "es": "Mejora de ROI Publicitario en GCP" }
+    },
+    {
+      "value": "-15%",
+      "label": { "en": "Excess Inventory via ML", "es": "Exceso de Inventario con ML" }
+    },
+    {
+      "value": "24/7",
+      "label": { "en": "Industrial Telemetry & Alerting", "es": "Telemetría y Alertas en Tiempo Real" }
+    }
+  ],
+  "projects": [
+    {
+      "id": "forecaster",
+      "category": "data-ai",
+      "featuredOnGithub": true,
+      "badge": { "en": "Cloud MLOps · Open Source", "es": "Cloud MLOps · Código Abierto" },
+      "title": {
+        "en": "Stock Forecasting Architecture",
+        "es": "Arquitectura de Forecasting Financiero"
+      },
+      "summary": {
+        "en": "End-to-end time-series forecasting system ingesting market feeds via yfinance, persisting high-frequency series in InfluxDB, visualizing live signals in Grafana, and running containerized on AWS App Runner.",
+        "es": "Sistema integral de pronóstico de series temporales que ingesta datos con yfinance, almacena métricas en InfluxDB, visualiza señales en Grafana y opera contenerizado en AWS App Runner."
+      },
+      "tags": ["Python", "InfluxDB", "Grafana", "Docker", "AWS App Runner"],
+      "repoUrl": "https://github.com/Alvinldf/forecaster",
+      "externalUrl": ""
+    },
+    {
+      "id": "molycop-telemetry",
+      "category": "engineering",
+      "featuredOnGithub": false,
+      "badge": { "en": "Industrial IoT · Molycop", "es": "IoT Industrial · Molycop" },
+      "title": {
+        "en": "Mining & SAG Mill Alerting Pipelines",
+        "es": "Pipelines y Alertas para Operaciones Mineras"
+      },
+      "summary": {
+        "en": "Full-stack software, dynamic operational thresholds, and hybrid cloud/on-prem data pipelines powering industrial telemetry products such as MillSlicer and OreVia Slurry.",
+        "es": "Desarrollo full-stack, lógica de estados dinámicos y pipelines híbridos cloud/on-premise para monitoreo industrial en productos como MillSlicer y OreVia Slurry."
+      },
+      "tags": ["Full-Stack", "Alerting Systems", "Time-Series", "Cloud & On-Prem"],
+      "repoUrl": "",
+      "externalUrl": "https://www.linkedin.com/in/alvin-sulca-vega/"
+    },
+    {
+      "id": "data-storytelling",
+      "category": "data-ai",
+      "featuredOnGithub": true,
+      "badge": { "en": "Education · YouTube + Repo", "es": "Educación · YouTube + Repo" },
+      "title": {
+        "en": "Data Storytelling in Python",
+        "es": "Data Storytelling con Python"
+      },
+      "summary": {
+        "en": "Hands-on notebooks and video tutorials teaching narrative data visualization, exploratory analysis, and communication of complex analytical insights for @alvinldf.",
+        "es": "Notebooks prácticos y tutoriales en video sobre visualización narrativa, análisis exploratorio y comunicación efectiva de hallazgos analíticos en @alvinldf."
+      },
+      "tags": ["Python", "Jupyter", "Data Visualization", "Storytelling"],
+      "repoUrl": "https://github.com/Alvinldf/DataStoryTelling-ParteUno",
+      "externalUrl": "https://www.youtube.com/@alvinldf"
+    },
+    {
+      "id": "rimac-attribution",
+      "category": "economics",
+      "featuredOnGithub": false,
+      "badge": { "en": "Enterprise Impact · +6% ROI", "es": "Impacto Empresarial · +6% ROI" },
+      "title": {
+        "en": "Cloud Ad Attribution & OKR Intelligence",
+        "es": "Atribución Digital en GCP e Inteligencia de OKRs"
+      },
+      "summary": {
+        "en": "Automated Python API pipelines integrating Meta and Google Ads into Google Cloud Platform and executive Power BI dashboards at RIMAC, increasing paid media ROI by 6%.",
+        "es": "Pipelines automatizados en Python integrando APIs de Meta y Google Ads con Google Cloud Platform y tableros ejecutivos en Power BI en RIMAC, elevando el ROI publicitario en 6%."
+      },
+      "tags": ["Python", "Google Cloud", "REST APIs", "Power BI"],
+      "repoUrl": "",
+      "externalUrl": "https://www.linkedin.com/in/alvin-sulca-vega/"
+    },
+    {
+      "id": "econometric-methods",
+      "category": "economics",
+      "featuredOnGithub": true,
+      "badge": { "en": "Econometrics · Open Source", "es": "Econometría · Código Abierto" },
+      "title": {
+        "en": "Time-Series & Econometric Methods",
+        "es": "Métodos Econométricos y Series de Tiempo"
+      },
+      "summary": {
+        "en": "Reusable Python toolkit for stationarity testing, ARIMA/volatility modeling, and quantitative macroeconomic research workflows.",
+        "es": "Repositorio de funciones cuantitativas en Python para pruebas de estacionariedad, modelado de series temporales e investigación macroeconómica."
+      },
+      "tags": ["Python", "Econometrics", "Time-Series", "Statistics"],
+      "repoUrl": "https://github.com/Alvinldf/econometricMethods",
+      "externalUrl": ""
+    },
+    {
+      "id": "nextjs-dashboard",
+      "category": "engineering",
+      "featuredOnGithub": true,
+      "badge": { "en": "Full-Stack Web · Open Source", "es": "Web Full-Stack · Código Abierto" },
+      "title": {
+        "en": "Typed Operational Web Dashboard",
+        "es": "Dashboard Web Operativo en TypeScript"
+      },
+      "summary": {
+        "en": "Modern responsive web dashboard built with Next.js and TypeScript showcasing modular routing, server-rendered metrics, and clean component architecture.",
+        "es": "Aplicación web moderna construida con Next.js y TypeScript enfocada en arquitectura modular, métricas operativas e interfaz responsiva."
+      },
+      "tags": ["TypeScript", "Next.js", "React", "UI Architecture"],
+      "repoUrl": "https://github.com/Alvinldf/nextjs-dashboard",
+      "externalUrl": ""
+    }
+  ],
+  "experience": [
+    {
+      "role": { "en": "Software Developer", "es": "Software Developer" },
+      "company": "Molycop Technologies",
+      "period": { "en": "May 2025 – Present", "es": "Mayo 2025 – Actualidad" },
+      "location": { "en": "Lima, Peru · Hybrid/Global", "es": "Lima, Perú · Global" },
+      "highlights": {
+        "en": [
+          "Develop and deploy full-stack applications, real-time alerting frameworks, and data integration pipelines for mining operations and SAG mills.",
+          "Implement system state logic, dynamic thresholds, and telemetry diagnostics for MillSlicer and OreVia Slurry.",
+          "Drive R&D, reliability improvements, and architecture maintenance across cloud and on-premises environments."
+        ],
+        "es": [
+          "Desarrollo y despliegue de software full-stack, sistemas de alertas en tiempo real y pipelines de integración de datos para operaciones mineras y molinos SAG.",
+          "Implementación de lógica de estados, límites dinámicos y diagnóstico de flujo de datos para MillSlicer y OreVia Slurry.",
+          "Contribución continua en I+D, mantenimiento evolutivo y confiabilidad sobre infraestructura cloud y on-premise."
+        ]
+      }
+    },
+    {
+      "role": { "en": "Digital Scientist", "es": "Digital Scientist" },
+      "company": "RIMAC Seguros",
+      "period": { "en": "Sep 2022 – Apr 2025", "es": "Sep 2022 – Abr 2025" },
+      "location": { "en": "Lima, Peru", "es": "Lima, Perú" },
+      "highlights": {
+        "en": [
+          "Engineered Python API integrations connecting Meta and Google ecosystems with Google Cloud Platform, lifting paid ad ROI by 6%.",
+          "Designed executive Power BI suites to track strategic OKRs and commercial conversion funnels.",
+          "Coordinated enterprise CRM migration streams with strict data-quality validation and zero schedule slippage."
+        ],
+        "es": [
+          "Desarrollé integraciones vía API en Python conectando Facebook y Google con Google Cloud Platform, incrementando el ROI de pauta digital en 6%.",
+          "Diseñé e implementé tableros en Power BI para monitorear OKRs e impulsar estrategias comerciales.",
+          "Coordiné la migración de software CRM garantizando integridad de datos y cumplimiento estricto de plazos."
+        ]
+      }
+    },
+    {
+      "role": { "en": "Business Intelligence Analyst", "es": "Analista de Business Intelligence" },
+      "company": "CONCEPTO Retail",
+      "period": { "en": "Jan 2022 – Aug 2022", "es": "Ene 2022 – Ago 2022" },
+      "location": { "en": "Lima, Peru", "es": "Lima, Perú" },
+      "highlights": {
+        "en": [
+          "Built Python demand-forecasting models that optimized stock replenishment and reduced excess inventory by 15%.",
+          "Automated real-time retail sales reporting pipelines across AWS and Power BI."
+        ],
+        "es": [
+          "Desarrollé modelos de pronóstico de demanda en Python que redujeron el exceso de inventario en 15%.",
+          "Automaticé sistemas de reportería comercial en tiempo real utilizando AWS y Power BI."
+        ]
+      }
+    },
+    {
+      "role": { "en": "Macroeconomic Research Member", "es": "Investigador — Observatorio Macroeconómico" },
+      "company": "Universidad ESAN",
+      "period": { "en": "2019 – 2021", "es": "2019 – 2021" },
+      "location": { "en": "Lima, Peru", "es": "Lima, Perú" },
+      "highlights": {
+        "en": [
+          "Conducted quantitative macroeconomic analysis and authored executive economic reports, laying the analytical foundation for my work in data science."
+        ],
+        "es": [
+          "Análisis cuantitativo de indicadores macroeconómicos y redacción de informes ejecutivos, consolidando mi base analítica y económica."
+        ]
+      }
+    }
+  ],
+  "education": [
+    {
+      "degree": {
+        "en": "M.Sc. in Data Science & Artificial Intelligence",
+        "es": "Máster en Ciencia de Datos e Inteligencia Artificial"
+      },
+      "institution": "IMF Smart Education",
+      "location": { "en": "Madrid, Spain", "es": "España" }
+    },
+    {
+      "degree": {
+        "en": "B.Sc. in Economics & International Business",
+        "es": "Bachiller en Economía y Negocios Internacionales"
+      },
+      "institution": "Universidad ESAN",
+      "location": { "en": "Lima, Peru", "es": "Lima, Perú" }
+    },
+    {
+      "degree": {
+        "en": "Continuing Specializations: GenAI/RAG, MLflow & Quantum Computing (Qiskit)",
+        "es": "Especialización Continua: GenAI/RAG, MLflow y Computación Cuántica (Qiskit)"
+      },
+      "institution": "Cloud, MLOps & Qubit by Qubit",
+      "location": { "en": "Global", "es": "Global" }
+    }
+  ]
+}
